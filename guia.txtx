@@ -1,0 +1,6 @@
+
+pip install pandas numpy matplotlib seaborn
+pip install streamlit openai pandas plotly
+pip install google-generativeai1
+
+python -m streamlit run aiops_app.py

@@ -66,8 +66,7 @@ def load_data():
         st.info("Ejecuta primero el script de análisis: python analitica.py")
         st.stop()
 
-if analyze_button:
-    df = load_data()
+df = load_data()
 
 # Sidebar - Filtros
 st.sidebar.header("🔍 Filtros")
