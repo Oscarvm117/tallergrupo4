@@ -1,0 +1,181 @@
+✅ Dataset cargado correctamente!
+Total de registros: 1000
+
+📊 Distribución de tráfico:
+Normal (0): 900
+Anómalo (1): 100
+Porcentaje anómalo: 10.00%
+
+🔴 Top IPs origen con más tráfico anómalo:
+src_ip
+192.168.1.3    38
+Unknown        37
+192.168.1.2    25
+dtype: int64
+
+🎯 Top IPs destino atacadas:
+dst_ip
+192.168.1.5    37
+192.168.1.6    35
+Unknown        28
+dtype: int64
+
+📡 Anomalías por protocolo:
+protocol
+ICMP/Other    36
+TCP           32
+UDP           32
+Name: count, dtype: int64
+
+🚩 Flags TCP en tráfico anómalo:
+tcp_flag
+SYN-ACK    11
+SYN         7
+None        7
+FIN         7
+Name: count, dtype: int64
+
+⚡ Análisis de picos de tráfico:
+Tamaño promedio de paquete: 0.5024
+Desviación estándar: 0.2896
+Umbral (mean + 2*std): 1.0817
+Paquetes con tamaño > umbral: 0 (0.0%)
+
+Tiempo inter-arribo promedio: 0.5123
+Umbral tiempo: 1.0745
+Paquetes con tiempo > umbral: 0 (0.0%)
+
+🎯 CLASIFICACIÓN DE AMENAZAS:
+================================================================================
+
+📊 Distribución de amenazas detectadas:
+threat_type
+Anomalous Traffic            46
+DoS/DDoS                     22
+UDP Flood / Amplification    14
+Data Exfiltration            12
+Port Scanning                 6
+Name: count, dtype: int64
+
+🚨 Distribución por severidad:
+severity
+Medio    52
+Alto     48
+Name: count, dtype: int64
+
+🔍 TOP 10 EVENTOS MÁS CRÍTICOS:
+================================================================================
+
+🚨 Evento Crítico #1
+   Tipo de Amenaza: Data Exfiltration
+   Severidad: Alto
+   IP Origen: Unknown → IP Destino: 192.168.1.6
+   Puerto: 11808 → 443
+   Protocolo: ICMP/Other | Flag: None
+   Tamaño paquete: 0.9993
+   Paquetes en 5s: 0.0714
+
+🚨 Evento Crítico #2
+   Tipo de Amenaza: UDP Flood / Amplification
+   Severidad: Alto
+   IP Origen: 192.168.1.2 → IP Destino: Unknown
+   Puerto: 22999 → 53
+   Protocolo: UDP | Flag: None
+   Tamaño paquete: 0.9850
+   Paquetes en 5s: 0.4286
+
+🚨 Evento Crítico #3
+   Tipo de Amenaza: Data Exfiltration
+   Severidad: Alto
+   IP Origen: Unknown → IP Destino: Unknown
+   Puerto: 1912 → 443
+   Protocolo: TCP | Flag: SYN-ACK
+   Tamaño paquete: 0.9828
+   Paquetes en 5s: 0.5000
+
+🚨 Evento Crítico #4
+   Tipo de Amenaza: DoS/DDoS
+   Severidad: Alto
+   IP Origen: 192.168.1.3 → IP Destino: Unknown
+   Puerto: 37398 → 80
+   Protocolo: TCP | Flag: None
+   Tamaño paquete: 0.9578
+   Paquetes en 5s: 0.7143
+
+🚨 Evento Crítico #5
+   Tipo de Amenaza: Data Exfiltration
+   Severidad: Alto
+   IP Origen: 192.168.1.2 → IP Destino: 192.168.1.6
+   Puerto: 3057 → 443
+   Protocolo: TCP | Flag: FIN
+   Tamaño paquete: 0.9435
+   Paquetes en 5s: 0.1429
+
+🚨 Evento Crítico #6
+   Tipo de Amenaza: UDP Flood / Amplification
+   Severidad: Alto
+   IP Origen: Unknown → IP Destino: Unknown
+   Puerto: 50704 → 443
+   Protocolo: UDP | Flag: None
+   Tamaño paquete: 0.9399
+   Paquetes en 5s: 0.0714
+
+🚨 Evento Crítico #7
+   Tipo de Amenaza: Data Exfiltration
+   Severidad: Alto
+   IP Origen: 192.168.1.3 → IP Destino: 192.168.1.6
+   Puerto: 41860 → 80
+   Protocolo: ICMP/Other | Flag: SYN
+   Tamaño paquete: 0.9341
+   Paquetes en 5s: 0.0000
+
+🚨 Evento Crítico #8
+   Tipo de Amenaza: DoS/DDoS
+   Severidad: Alto
+   IP Origen: 192.168.1.3 → IP Destino: 192.168.1.5
+   Puerto: 42093 → 80
+   Protocolo: ICMP/Other | Flag: SYN-ACK
+   Tamaño paquete: 0.9320
+   Paquetes en 5s: 0.9286
+
+🚨 Evento Crítico #9
+   Tipo de Amenaza: UDP Flood / Amplification
+   Severidad: Alto
+   IP Origen: 192.168.1.3 → IP Destino: 192.168.1.6
+   Puerto: 3965 → 53
+   Protocolo: UDP | Flag: None
+   Tamaño paquete: 0.9213
+   Paquetes en 5s: 0.0714
+
+🚨 Evento Crítico #10
+   Tipo de Amenaza: Data Exfiltration
+   Severidad: Alto
+   Tipo de Amenaza: Data Exfiltration
+   Severidad: Alto
+   Severidad: Alto
+   IP Origen: Unknown → IP Destino: 192.168.1.6
+   IP Origen: Unknown → IP Destino: 192.168.1.6
+   Puerto: 45947 → 443
+   Protocolo: ICMP/Other | Flag: FIN
+   Tamaño paquete: 0.9191
+   Paquetes en 5s: 0.3571
+
+✅ Visualización guardada: 'analisis_completo_anomalias.png'
+
+💾 Exportadas 100 anomalías a 'anomalias_detectadas.csv'
+
+================================================================================
+📋 RESUMEN EJECUTIVO
+================================================================================
+Total de registros analizados: 1000
+Anomalías detectadas: 100 (10.0%)
+Eventos de alta severidad: 48
+Eventos de media severidad: 52
+
+Principales amenazas:
+  - Anomalous Traffic: 46 eventos
+  - DoS/DDoS: 22 eventos
+  - UDP Flood / Amplification: 14 eventos
+
+✅ ANÁLISIS COMPLETADO - Listo para componente AIOps
+================================================================================
